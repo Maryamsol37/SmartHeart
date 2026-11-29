@@ -1,0 +1,25 @@
+{
+    "SVC": {
+        "C": 1,
+        "kernel": "rbf"
+    },
+    "Random Forest": {
+        "max_depth": null,
+        "n_estimators": 100
+    },
+    "XGBoost": {
+        "max_depth": 5,
+        "n_estimators": 100
+    },
+    "CatBoost": {
+        "depth": 6,
+        "iterations": 200
+    },
+    "AdaBoost": {
+        "n_estimators": 100
+    },
+    "Extra Trees": {
+        "max_depth": null,
+        "n_estimators": 200
+    }
+}
