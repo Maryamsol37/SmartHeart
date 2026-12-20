@@ -1,0 +1,5 @@
+Test,Paper,Phase 2 baseline,Improved
+"Original split, accuracy",92.86%,92.86%,92.02%
+"Original split, AUC",97.14%,97.07%,97.22%
+"Duplicate-safe CV, accuracy",not reported,86.6% ± 2.7,87.4% ± 2.4
+"Duplicate-safe CV, AUC",not reported,92.6% ± 1.7,93.1% ± 1.8
